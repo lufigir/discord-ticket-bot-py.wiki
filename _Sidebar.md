@@ -1,7 +1,5 @@
 # [Home](https://github.com/astrxnomo/discord-ticket-bot-py/wiki)
-
-## [Get Started](https://github.com/astrxnomo/discord-ticket-bot-py#get-started)
-  - [Install](https://github.com/astrxnomo/discord-ticket-bot-py#install-)
+  - [Installations](https://github.com/astrxnomo/discord-ticket-bot-py#install-)
 ## [Setup the bot](https://github.com/astrxnomo/discord-ticket-bot-py#setup-the-bot-)
   - [Change prefix](https://github.com/astrxnomo/discord-ticket-bot-py#change-prefix)
   - [Setting parameters](https://github.com/astrxnomo/discord-ticket-bot-py#setting-parameters-)
