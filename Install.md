@@ -1,4 +1,3 @@
-# Install
 1. We need to install the library [discord-components](https://devkiki7000.gitbook.io/discord-components/)
 
 ```py
