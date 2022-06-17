@@ -1,9 +1,11 @@
-* [Get Started](https://github.com/astrxnomo/discord-ticket-bot-py#get-started)
-* [Install](https://github.com/astrxnomo/discord-ticket-bot-py#install-)
-* [Setup the bot](https://github.com/astrxnomo/discord-ticket-bot-py#setup-the-bot-)
+# Home
+
+## [Get Started](https://github.com/astrxnomo/discord-ticket-bot-py#get-started)
+  - [Install](https://github.com/astrxnomo/discord-ticket-bot-py#install-)
+## [Setup the bot](https://github.com/astrxnomo/discord-ticket-bot-py#setup-the-bot-)
   - [Change prefix](https://github.com/astrxnomo/discord-ticket-bot-py#change-prefix)
   - [Setting parameters](https://github.com/astrxnomo/discord-ticket-bot-py#setting-parameters-)
-* [Running the bot](https://github.com/astrxnomo/discord-ticket-bot-py#running-the-bot)
+## [Running the bot](https://github.com/astrxnomo/discord-ticket-bot-py#running-the-bot)
   - [Ticket channel](https://github.com/astrxnomo/discord-ticket-bot-py#ticket-channel)
   - [Ticket command](https://github.com/astrxnomo/discord-ticket-bot-py#ticket-command)
   - [Testing the bot](https://github.com/astrxnomo/discord-ticket-bot-py#testing-the-bot)
@@ -12,4 +14,4 @@
       - [Call staff function](https://github.com/astrxnomo/discord-ticket-bot-py#call-staff-function)
       - [Close ticket function](https://github.com/astrxnomo/discord-ticket-bot-py#close-ticket-function)
     - [Ticket logs](https://github.com/astrxnomo/discord-ticket-bot-py#ticket-logs)
-* [Customizing the bot](https://github.com/astrxnomo/discord-ticket-bot-py#customizing-the-bot)
+## [Customizing the bot](https://github.com/astrxnomo/discord-ticket-bot-py#customizing-the-bot)
