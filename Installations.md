@@ -22,7 +22,7 @@ pip install --upgrade discord-components
 
 > ⚠️ If you meet an error `No matching distribution found for discord-components` when installing, try updating the python version! (It must be upper than 3.6)
 
-## Creating the bot
+## Installing the bot
 
 We need to create the bot in Discord Developer Portal. If you have no idea how to do it follow this [documentation](https://discord.com/developers/docs/getting-started#creating-an-app).
 
