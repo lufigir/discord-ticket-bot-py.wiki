@@ -13,27 +13,25 @@ In the ticket channel we are going to execute the command `tb!ticket` (remember 
 ![image](https://user-images.githubusercontent.com/75272665/174154120-df75f170-b378-4324-857a-53050a2c1884.png)
 
 ```py
-@bot.command()
-@commands.has_permissions(administrator=True)
-async def ticket(ctx):
-    await ctx.message.delete()
+@bot.event
+async def on_button_click(interaction):
 
-    #Embed title and description
-    embed = discord.Embed(title ='Tickets', description ='Welcome to tickets system.', color=embed_color) 
+    canal = interaction.channel
+    canal_logs = interaction.guild.get_channel(id_channel_ticket_logs)
 
-    #Embed image
-    embed.set_image(url='https://i.imgur.com/FoI5ITb.png')
+    if interaction.component.custom_id == "Ticket":
+        await interaction.send(
 
-    await ctx.send(
-        embed = embed,
-        components = [
-            Button(
-                custom_id = 'Ticket',
-                label = "Create a ticket",
-                style = ButtonStyle.green,
-                emoji ='🔧')
-        ]
-    )
+            #Embed button
+            components = [
+                Select(
+                    placeholder = "How can we help you?",
+                    options = [
+                        SelectOption(label="Question", value="question", description='If you have a simple question.', emoji='❔'),
+                        SelectOption(label="Help", value="help", description='If you need help from us.', emoji='🔧'),
+                        SelectOption(label="Report", value="report", description='To report a misbehaving user.', emoji='🚫'),
+                    ],
+                    custom_id = "menu")])
 ```
 ## Testing the bot
 
