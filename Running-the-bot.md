@@ -12,6 +12,29 @@ In the ticket channel we are going to execute the command `tb!ticket` (remember 
 
 ![image](https://user-images.githubusercontent.com/75272665/174154120-df75f170-b378-4324-857a-53050a2c1884.png)
 
+```py
+@bot.command()
+@commands.has_permissions(administrator=True)
+async def ticket(ctx):
+    await ctx.message.delete()
+
+    #Embed title and description
+    embed = discord.Embed(title ='Tickets', description ='Welcome to tickets system.', color=embed_color) 
+
+    #Embed image
+    embed.set_image(url='https://i.imgur.com/FoI5ITb.png')
+
+    await ctx.send(
+        embed = embed,
+        components = [
+            Button(
+                custom_id = 'Ticket',
+                label = "Create a ticket",
+                style = ButtonStyle.green,
+                emoji ='🔧')
+        ]
+    )
+```
 ## Testing the bot
 
 ### Select function
