@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/astrxnomo/discord-ticket-bot-py/wiki)
 
 ## [Get Started](https://github.com/astrxnomo/discord-ticket-bot-py#get-started)
   - [Install](https://github.com/astrxnomo/discord-ticket-bot-py#install-)
