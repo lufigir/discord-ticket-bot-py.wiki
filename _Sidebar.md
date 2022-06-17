@@ -1,6 +1,6 @@
 # [Home](https://github.com/astrxnomo/discord-ticket-bot-py/wiki)
-- [Objetives](https://github.com/astrxnomo/basic-data-structures-py/wiki#objetives)
-- [Acknowledgements](https://github.com/astrxnomo/basic-data-structures-py/wiki#acknowledgements)
+- [Objetives](https://github.com/astrxnomo/discord-ticket-bot-py/wiki#objetives)
+- [Acknowledgements](https://github.com/astrxnomo/discord-ticket-bot-py/wiki#acknowledgements)
 ## [Installations](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations)
 - [Installing discord.py](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#installing-discordpy)
 - [Installing discord-components](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#installing-discord-components)
