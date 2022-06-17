@@ -16,5 +16,5 @@
     - [Inside the ticket](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Running-the-bot#inside-the-ticket)
       - [Call staff function](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Running-the-bot#call-staff-function)
       - [Close ticket function](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Running-the-bot#close-ticket-function)
-    - [Ticket logs](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Running-the-bot#ticket-logs)
+    - [Ticket logs function](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Running-the-bot#ticket-logs)
 ## [Customizing the bot](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Customizing-the-bot)
