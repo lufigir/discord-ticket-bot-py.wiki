@@ -2,7 +2,7 @@ Up to this part of the guide the bot should be working, with the default values 
 
 ## Ticket channel
 
-Now we will create the channel where our message will go to create tickets
+Now we will create the channel where our message will go to create tickets.
 
 ![image](https://user-images.githubusercontent.com/75272665/174153373-7f1113f5-c21b-4592-98f6-99478fdd7307.png)
 
