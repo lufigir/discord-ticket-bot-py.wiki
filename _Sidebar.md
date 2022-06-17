@@ -1,4 +1,6 @@
 # [Home](https://github.com/astrxnomo/discord-ticket-bot-py/wiki)
+- [Objetives](https://github.com/astrxnomo/basic-data-structures-py/wiki#objetives)
+- [Acknowledgements](https://github.com/astrxnomo/basic-data-structures-py/wiki#acknowledgements)
 ## [Installations](https://github.com/astrxnomo/discord-ticket-bot-py#install-)
 ## [Setup the bot](https://github.com/astrxnomo/discord-ticket-bot-py#setup-the-bot-)
   - [Change prefix](https://github.com/astrxnomo/discord-ticket-bot-py#change-prefix)
