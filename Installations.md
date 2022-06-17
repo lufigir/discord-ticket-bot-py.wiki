@@ -19,6 +19,10 @@ We need to install the library [discord-components](https://devkiki7000.gitbook.
 ```py
 pip install --upgrade discord-components
 ```
+if the above command does not work try this:
+```py
+py -m pip install --upgrade discord-components
+```
 
 > ⚠️ If you meet an error `No matching distribution found for discord-components` when installing, try updating the python version! (It must be upper than 3.6)
 
