@@ -120,7 +120,7 @@ When one of the options is selected, the bot will send a confirmation message wh
                         Button(custom_id = 'close_yes', label = "Yes", style = ButtonStyle.green),
                         Button(custom_id = 'close_no', label = "No", style = ButtonStyle.red)]])
 ```
-### Ticket logs
+### Ticket logs function
 
 When the ticket has been closed, a message will be automatically sent to the ticket log channel with basic ticket information.
 
