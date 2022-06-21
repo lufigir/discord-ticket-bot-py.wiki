@@ -19,7 +19,7 @@ embed_color = 0xfcd005
 > [Go to code]()
 
 
-We must enable server members intent and copy the bot token from the Discord developer portal and paste it inside the quotation marks `' '`
+We must enable server members intent and copy the [bot token](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#get-bot-token) from the Discord developer portal and paste it inside the quotation marks `' '`
 ```py
 bot.run(' ')
 ```
