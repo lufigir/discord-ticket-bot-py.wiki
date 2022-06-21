@@ -8,6 +8,7 @@
   - [Create an Application](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#create-an-application)
   - [Add a Bot Account](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#add-a-bot-account)
   - [Invite Your Bot](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#invite-your-bot)
+  - [Get Bot Token](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Installations#get-bot-token)
 ## [Setup the bot](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Setup-the-bot)
   - [Change prefix](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Setup-the-bot#change-prefix)
   - [Setting parameters](https://github.com/astrxnomo/discord-ticket-bot-py/wiki/Setup-the-bot#setting-parameters)
