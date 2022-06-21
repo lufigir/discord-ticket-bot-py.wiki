@@ -83,3 +83,13 @@ By default, the generated link will not grant any permissions to your bot when i
 So make sure you give `Administrator` permission to the bot.
 
 ![image](https://user-images.githubusercontent.com/75272665/174897913-faa05682-7bee-4a9a-8e0d-72b145a1df9b.png)
+
+### Get Bot Token
+
+Head back to the bot page and click on `Click to Reveal Token` just above the `Copy` and `Regenerate` buttons to take a peek at your token.
+
+![image](https://user-images.githubusercontent.com/75272665/174898482-14b42824-3d71-4c0a-a770-59749a9667ee.png)
+
+> ⚠️ Handle your bot token with care! Anyone who has your token will have access to your bot account. Be sure to store it in a secure location and never give it to anybody.
+>If you ever believe your token has been compromised, be sure to hit the Regenerate button (as seen above) to invalidate your old token and get a brand new token.
+
