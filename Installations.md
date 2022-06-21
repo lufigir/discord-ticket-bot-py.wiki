@@ -1,6 +1,8 @@
 
 We suggest you be familiar with discord.py and python. This is a Ticket Bot guide so it couldn't contain a lot of python explanations.
 
+***
+
 ## Installing discord.py
 We need to install the library [discord.py](https://discordpy.readthedocs.io/en/stable/)
 
@@ -10,6 +12,8 @@ py -3 -m pip install -U discord.py
 ```
 
 If you are using another operating system or virtual machine go to this [site](https://discordpy.readthedocs.io/en/stable/intro.html#installing).
+
+***
 
 
 ## Installing discord-components
@@ -25,6 +29,8 @@ py -m pip install --upgrade discord-components
 ```
 
 > ⚠️ If you meet an error `No matching distribution found for discord-components` when installing, try updating the python version! (It must be upper than 3.6)
+
+***
 
 ## Installing the bot
 
